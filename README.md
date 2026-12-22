@@ -7,3 +7,7 @@ To install it for the first time, use the FolderMap.zip and setup guide you were
 ## Bootstrap Explorer
 
 The Bootstrap Explorer extension is kept in the [BootstrapExplorer](BootstrapExplorer/) folder (not in Releases). See its README.
+
+## Paper Finder
+
+The Paper Finder extension is kept in the [PaperFinder](PaperFinder/) folder (not in Releases). See its README.
