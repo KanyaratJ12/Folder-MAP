@@ -1,6 +1,6 @@
 # Bootstrap Explorer
 
-New versions of the **Bootstrap Explorer** VS Code extension by PMXMORU (explore PsN bootstrap results on your own computer). This folder is separate from Folder Map, whose versions are in this repository's Releases.
+New versions of the **Bootstrap Explorer** VS Code extension by PMX-MORU-TEAM (explore PsN bootstrap results on your own computer). This folder is separate from Folder Map, whose versions are in this repository's Releases.
 
 ## Install (first time)
 
@@ -10,9 +10,13 @@ New versions of the **Bootstrap Explorer** VS Code extension by PMXMORU (explore
 
 ## Updates
 
-From version 1.2.1, about 30 seconds after VS Code opens and every 4 hours, Bootstrap Explorer reads `latest.json` in this folder. If it names a newer version, the extension downloads `Bootstrap-Explorer.vsix`, installs it and offers to reload VS Code (save your project in the browser tab first). Nothing about your files or results is sent. You can also click **Check for a new version** under the boot, or choose **ask** / **off** in Settings (search "Bootstrap Explorer").
+About 30 seconds after VS Code opens, each time you open the app, and every 2 hours, Bootstrap Explorer reads `version.json` in this folder. If it names a newer version, the extension downloads `Bootstrap-Explorer.vsix`, installs it and offers to reload VS Code (save your project in the browser tab first). Nothing about your files or results is sent. You can also click **Check for a new version** under the boot, or choose **ask** / **off** in Settings (search "Bootstrap Explorer").
+
+## Old copies (publisher PMXMORU)
+
+Until 22 Dec 2026 the publisher was PMXMORU. Old copies (1.2.x) read `latest.json`, which points them to `Bootstrap-Explorer-switch.vsix` (1.2.3, a one-off switch build). It installs the PMX-MORU-TEAM version, which then removes the old copy. Keep `latest.json` and the switch file as they are. Copies older than 1.2.1 cannot update: uninstall them and install `Bootstrap-Explorer.vsix` by hand.
 
 ## Publishing a new version (maintainer)
 
 1. Build the new `.vsix` with a higher version number.
-2. Replace `Bootstrap-Explorer.vsix` here with it, and change `version` in `latest.json` to the same number.
+2. Replace `Bootstrap-Explorer.vsix` here with it, and change `version` in `version.json` to the same number.
