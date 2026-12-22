@@ -1,8 +1,12 @@
-# Folder Map: releases
+# Folder Map and BootStrappy: downloads
 
-This repository holds only the released **FolderMap.vsix** files for the Folder Map VS Code extension. Installed copies of Folder Map (version 1.8.0 or newer) check the latest release here and update themselves.
+This repository holds only the finished versions of two VS Code extensions. Installed copies check here and update themselves.
 
-To install it for the first time, use the FolderMap.zip and setup guide you were given, or download `FolderMap.vsix` from the latest release on the right and in VS Code choose **Extensions > ... > Install from VSIX...**.
+## Folder Map
+
+See what is in every project folder, on one page inside VS Code. The newest version is in the [FolderMap](FolderMap/) folder.
+
+To install it for the first time, use the FolderMap.zip and setup guide you were given, or download [FolderMap.vsix](FolderMap/FolderMap.vsix). In VS Code choose **Extensions > ... > Install from VSIX...**. Later versions arrive by themselves.
 
 ## Bootstrap Explorer
 
