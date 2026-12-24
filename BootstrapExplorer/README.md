@@ -6,7 +6,7 @@ New versions of the **BootStrappy** VS Code extension by PMX-MORU-TEAM (check, c
 
 1. Download [Bootstrap-Explorer.vsix](Bootstrap-Explorer.vsix) (click it, then the download button).
 2. In VS Code: Extensions view, the `...` menu, **Install from VSIX...**, pick the file.
-3. Click the boot in the Activity Bar, then **New project**. It opens in your browser (Chrome recommended).
+3. Click the boot in the Activity Bar, then **New project** on the page. It opens in your browser (Chrome recommended).
 
 ## Updates
 
